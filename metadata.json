@@ -1,0 +1,6 @@
+{
+  "name": "Story App",
+  "description": "A four-page React application that generates an interactive story based on user-defined age and genre, plays a 7-sentence game, and provides a grand finale with visual and audio guidance.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
